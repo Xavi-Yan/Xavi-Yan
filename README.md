@@ -53,7 +53,4 @@ Computer science student at Rice University ’28. [Email](mailto:xavi.yan06@gma
 - [XaviLab Dashboard](https://github.com/Xavi-Yan/xavilab-dashboard) — A Laravel dashboard for managing proxy services, based on V2Board.
 - [STAT 410 Final Project](https://github.com/Xavi-Yan/STAT410-Final-Project) — A team benchmark of AI response times, with my regression analysis in R.
 
-## GitHub languages
-
 ![Languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Xavi-Yan&theme=github_dark)
-![Languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Xavi-Yan&theme=github_dark)
