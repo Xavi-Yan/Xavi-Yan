@@ -46,10 +46,10 @@ Computer science student at Rice University. [Email](mailto:xavi.yan06@gmail.com
 
 - [ATLAS](https://github.com/Xavi-Yan/ATLAS) — An offline iOS travel planner with a map and trip timeline, built in SwiftUI.
 - [microtrade](https://github.com/Xavi-Yan/microtrade) — A C++20 order book project.
-- [Letterwell](https://github.com/Xavi-Yan/letterwell) — A self-hosted email drafting app powered by Claude.
 
 ## Past projects
 
+- [Letterwell](https://github.com/Xavi-Yan/letterwell) — A self-hosted email drafting app powered by Claude.
 - [XaviLab Dashboard](https://github.com/Xavi-Yan/xavilab-dashboard) — A Laravel dashboard for managing proxy services, based on V2Board.
 - [STAT 410 Final Project](https://github.com/Xavi-Yan/STAT410-Final-Project) — A team benchmark of AI response times, with my regression analysis in R.
 
