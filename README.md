@@ -1,6 +1,6 @@
 # Hi, I'm Xavier Yan
 
-Computer science student at Rice University ’28. [Email](mailto:xavi.yan06@gmail.com) · [LinkedIn](https://www.linkedin.com/in/xiaoyuan-yan/)
+Computer science student at Rice University. [Email](mailto:xavi.yan06@gmail.com) · [LinkedIn](https://www.linkedin.com/in/xiaoyuan-yan/)
 
 ## Skills
 
